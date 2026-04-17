@@ -1,0 +1,6 @@
+Place your trained model files here:
+- model_music_cnn.keras
+- model_music_crnn.keras
+- classes.json
+
+Download these from /kaggle/working/ after your Kaggle training run completes.
